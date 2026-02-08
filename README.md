@@ -27,4 +27,4 @@ Vibe coding lets me turn that intuition into reality. What used to be a mental m
 Code becomes a **medium for thinking**, not just implementation.
 
 ### 💌 Say "Ciao"!
-If this makes sense to you, we should probably talk!
+If this makes sense to you, [we should probably talk](mailto:lucadebort@pm.me)!
